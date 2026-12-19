@@ -2,9 +2,10 @@
 
 Production FastAPI service with persistent semantic caching (**PostgreSQL + pgvector**), lightweight **ONNX Runtime** embeddings (`all-MiniLM-L6-v2`, 384-dim, no PyTorch), **Groq Cloud LLM** (`qwen/qwen3.8-27b`) integration, peppered HMAC-SHA256 API key authentication, persistent PostgreSQL rate limiting, deterministic safety guards against false cache hits, and full **AWS** deployment via CloudFormation.
 
-## Live AWS Deployment
+## Live AWS Deployment & Demo Video
 - **HTTPS Interactive UI (CloudFront + ALB):** https://d2i5hsg3wa32dn.cloudfront.net/ui
 - **Readiness Endpoint:** https://d2i5hsg3wa32dn.cloudfront.net/ready
+- **Live Demo Video (Google Drive):** https://drive.google.com/file/d/1wWkVUcsprxIIALdOwyF9JXNTolDihibZ/view?usp=drive_link
 - **GitHub Repository:** https://github.com/Kerolos247/CloudProject
 - **AWS Region:** `eu-north-1` (Stockholm, AZs `eu-north-1a` & `eu-north-1b`)
 

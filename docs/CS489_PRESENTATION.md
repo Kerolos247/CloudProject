@@ -2,6 +2,7 @@
 
 **Presentation File:** `D:\CloudLast\Semantic Caching LLM API on AWS.pptx`  
 **Live HTTPS Demo:** https://d2i5hsg3wa32dn.cloudfront.net/ui  
+**Live Demo Video (Google Drive):** https://drive.google.com/file/d/1wWkVUcsprxIIALdOwyF9JXNTolDihibZ/view?usp=drive_link  
 **GitHub Repository:** https://github.com/Kerolos247/CloudProject  
 **AWS Region:** `eu-north-1` (Stockholm, AZs `eu-north-1a` & `eu-north-1b`)
 
